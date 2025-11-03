@@ -19,7 +19,7 @@
     <meta-data android:name="flutterEmbedding" android:value="2" />
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyALFb8vVSsZ83kZ9HSWOItQipzVI8dAcA8"/>
+            android:value="key"/>
 
         <activity
             android:name=".MainActivity"
