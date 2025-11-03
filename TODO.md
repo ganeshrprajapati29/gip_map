@@ -1,0 +1,7 @@
+- [x] Update pubspec.yaml: Add flutter_local_notifications and flutter_launcher_icons dependencies
+- [x] Configure flutter_launcher_icons in pubspec.yaml with app icon URL
+- [x] Make MyApp stateful in main.dart to manage theme mode
+- [x] Add dark mode toggle in map_page app bar
+- [x] Initialize flutter_local_notifications in main.dart
+- [x] Add notification calls in _startMock and _stopMock in map_page.dart
+- [ ] Run cd snapchat && flutter pub get && flutter pub run flutter_launcher_icons
